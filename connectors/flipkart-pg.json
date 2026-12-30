@@ -1,0 +1,15 @@
+﻿{
+  "name": "flipkart-pg-connector",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "database.hostname": "postgres",
+    "database.port": "5432",
+    "database.user": "${env:POSTGRES_USER}",
+    "database.password": "${env:POSTGRES_PASSWORD}",
+    "database.dbname": "flipkart",
+    "topic.prefix": "flipkart",
+    "plugin.name": "pgoutput",
+    "slot.name": "flipkart_debezium_slot",
+    "publication.autocreate.mode": "filtered"
+  }
+}

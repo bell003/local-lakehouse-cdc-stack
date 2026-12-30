@@ -1,0 +1,16 @@
+﻿# Local secrets
+.env
+
+# Heavy JARs (downloaded via scripts/download-jars.ps1 or .sh)
+jars/*.jar
+
+# Scratch notebooks, logs, and local outputs
+work-dir/*
+!work-dir/.gitkeep
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

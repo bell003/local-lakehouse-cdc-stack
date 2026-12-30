@@ -1,0 +1,3 @@
+﻿CREATE DATABASE superset;
+CREATE DATABASE airflow;
+CREATE DATABASE flipkart;
